@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:keepScreenOn="true">
+
+    <!-- Main Container -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <!-- 左側：時間 (時在上，分在下) -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingEnd="40dp">
+
+            <TextClock
+                android:id="@+id/clockHours"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/iansui"
+                android:format12Hour="hh"
+                android:format24Hour="HH"
+                android:includeFontPadding="false"
+                android:textColor="#FFFFFF"
+                android:textSize="120sp" />
+
+            <TextClock
+                android:id="@+id/clockMinutes"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/iansui"
+                android:format12Hour="mm"
+                android:format24Hour="mm"
+                android:includeFontPadding="false"
+                android:textColor="#FFFFFF"
+                android:textSize="120sp" />
+        </LinearLayout>
+
+        <!-- 右側：其他資訊 -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/iansui"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:text="日期載入中..."
+                android:textColor="#FFFFFF"
+                android:textSize="60sp" />
+
+            <TextView
+                android:id="@+id/tvLunar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                android:fontFamily="@font/iansui"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:text="農曆載入中..."
+                android:textColor="#FFFFFF"
+                android:textSize="46sp" />
+
+            <TextView
+                android:id="@+id/tvWeather"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/iansui"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:text="天氣載入中..."
+                android:textColor="#FFFFFF"
+                android:textSize="46sp" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>
